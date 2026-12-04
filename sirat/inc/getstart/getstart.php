@@ -425,7 +425,7 @@ function sirat_mostrar_guide() {
 			    		<p><img src="<?php echo esc_url(get_template_directory_uri()); ?>/inc/getstart/images/tick.png" alt="" /><?php esc_html_e('Regular Updates.', 'sirat'); ?></p>
 			    		<p><img src="<?php echo esc_url(get_template_directory_uri()); ?>/inc/getstart/images/tick.png" alt="" /><?php esc_html_e('Dedicated Support.', 'sirat'); ?></p>
 			    	</div>
-			    	<p><?php esc_html_e('Upgrade now and give your website the professional edge it deserves, all at an unbeatable price of $119!', 'sirat'); ?></p>
+			    	<p><?php esc_html_e('Upgrade now and give your website the professional edge it deserves, all at an unbeatable price of $99!', 'sirat'); ?></p>
 			    	<div class="pro-links">
 						<a href="<?php echo esc_url( SIRAT_THEME_BUNDLE_BUY_NOW ); ?>" target="_blank" class="bundle-buy"><?php esc_html_e('Get Bundle', 'sirat'); ?></a>
 						<a href="<?php echo esc_url( SIRAT_THEME_BUNDLE_DOC ); ?>" target="_blank" class="bundle-doc"><?php esc_html_e('Documentation', 'sirat'); ?></a>
@@ -462,7 +462,7 @@ function sirat_mostrar_guide() {
 	    		</div>
 	    		<div class="bundle-text">
 		  			<h2><?php esc_html_e('WP THEME BUNDLE','sirat'); ?></h2>
-					<h4><?php esc_html_e('Get Access to 500+ Premium WordPress Themes At Just $119','sirat'); ?></h4>
+					<h4><?php esc_html_e('Get Access to 500+ Premium WordPress Themes At Just $99','sirat'); ?></h4>
 					<div class="bundle-button">
 			  			<a href="<?php echo esc_url( 'https://www.vwthemes.com/discount/FREEBREF?redirect=/products/wp-theme-bundle'); ?>" target="_blank"><?php esc_html_e('Get 20% OFF On Bundle', 'sirat'); ?></a>
 			  		</div>

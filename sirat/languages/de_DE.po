@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Sirat 1.3.9\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/sirat\n"
+"Report-Msgid-Bugs-To: https://WordPress.org/support/theme/sirat\n"
 "POT-Creation-Date: 2024-07-29T10:01:35+05:30\n"
 "PO-Revision-Date: 2024-08-26 11:37+0530\n"
 "Last-Translator: \n"
@@ -23,8 +23,8 @@ msgstr "Sirat"
 
 #. Theme URI of the theme
 #: style.css functions.php:455
-msgid "https://www.vwthemes.com/products/free-multipurpose-wordpress-theme"
-msgstr "https://www.vwthemes.com/products/free-multipurpose-wordpress-theme"
+msgid "https://www.vwthemes.com/products/free-multipurpose-WordPress-theme"
+msgstr "https://www.vwthemes.com/products/free-multipurpose-WordPress-theme"
 
 #. Description of the theme
 #: style.css
@@ -241,16 +241,16 @@ msgid "https://preview.vwthemesdemo.com/docs/free-sirat/"
 msgstr "https://preview.vwthemesdemo.com/docs/free-sirat/"
 
 #: functions.php:446
-msgid "https://wordpress.org/support/theme/sirat/"
-msgstr "https://wordpress.org/support/theme/sirat/"
+msgid "https://WordPress.org/support/theme/sirat/"
+msgstr "https://WordPress.org/support/theme/sirat/"
 
 #: functions.php:447
-msgid "https://wordpress.org/support/theme/sirat/reviews"
-msgstr "https://wordpress.org/support/theme/sirat/reviews"
+msgid "https://WordPress.org/support/theme/sirat/reviews"
+msgstr "https://WordPress.org/support/theme/sirat/reviews"
 
 #: functions.php:448
-msgid "https://www.vwthemes.com/products/multipurpose-wordpress-theme"
-msgstr "https://www.vwthemes.com/products/multipurpose-wordpress-theme"
+msgid "https://www.vwthemes.com/products/multipurpose-WordPress-theme"
+msgstr "https://www.vwthemes.com/products/multipurpose-WordPress-theme"
 
 #: functions.php:449
 msgid "https://preview.vwthemesdemo.com/vw-sirat/"
@@ -269,8 +269,8 @@ msgid "https://www.vwthemes.com/contact/"
 msgstr "https://www.vwthemes.com/contact/"
 
 #: functions.php:453
-msgid "https://developer.wordpress.org/themes/advanced-topics/child-themes/"
-msgstr "https://developer.wordpress.org/themes/advanced-topics/child-themes/"
+msgid "https://developer.WordPress.org/themes/advanced-topics/child-themes/"
+msgstr "https://developer.WordPress.org/themes/advanced-topics/child-themes/"
 
 #: functions.php:458
 msgid "Sirat WordPress Theme"
@@ -644,11 +644,11 @@ msgstr "Slider-Einstellungen"
 msgid ""
 "Free theme has 3 slides options, For unlimited slides and more options <a "
 "class=\"go-pro-btn\" target=\"blank\" href=\"https://www.vwthemes.com/"
-"products/multipurpose-wordpress-theme/\">GET PRO</a>"
+"products/multipurpose-WordPress-theme/\">GET PRO</a>"
 msgstr ""
 "Das kostenlose Theme bietet 3 Folienoptionen. Für unbegrenzte Folien und "
 "weitere Optionen <a class=\"go-pro-btn\" target=\"blank\" href=\"https://www."
-"vwthemes.com/products/multipurpose-wordpress-theme/\">JETZT PRO ERHALTEN</a>"
+"vwthemes.com/products/multipurpose-WordPress-theme/\">JETZT PRO ERHALTEN</a>"
 
 #: inc/customizer.php:485 inc/customizer.php:2927
 msgid "Show / Hide Slider"
@@ -846,11 +846,11 @@ msgstr "Einstellungen unserer Dienste"
 msgid ""
 "For more options of services section <a class=\"go-pro-btn\" "
 "target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-"
-"wordpress-theme/\">GET PRO</a>"
+"WordPress-theme/\">GET PRO</a>"
 msgstr ""
 "Für weitere Optionen des Dienstleistungsbereichs <a class=\"go-pro-btn\" "
 "target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-"
-"wordpress-theme/\">JETZT PRO ERHALTEN</a>"
+"WordPress-theme/\">JETZT PRO ERHALTEN</a>"
 
 #: inc/customizer.php:900
 msgid "Add Section Title"
@@ -1015,12 +1015,12 @@ msgstr "Fußzeilen-Einstellungen"
 #: inc/customizer.php:1242
 msgid ""
 "For more options of footer section <a class=\"go-pro-btn\" target=\"blank\" "
-"href=\"https://www.vwthemes.com/products/multipurpose-wordpress-theme\">GET "
+"href=\"https://www.vwthemes.com/products/multipurpose-WordPress-theme\">GET "
 "PRO</a>"
 msgstr ""
 "Für weitere Optionen des Fußzeilenbereichs <a class=\"go-pro-btn\" "
 "target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-"
-"wordpress-theme/\">JETZT PRO ERHALTEN</a>"
+"WordPress-theme/\">JETZT PRO ERHALTEN</a>"
 
 #: inc/customizer.php:1252
 msgid "Show / Hide Footer"
@@ -1744,7 +1744,7 @@ msgid ""
 "friendly,feature-rich, and multipurpose that best suit designers, bloggers "
 "and other professionals who are working in the creative fields."
 msgstr ""
-"Alle unsere wordpress-Themes sind modern, minimalistisch, 100 % responsiv, "
+"Alle unsere WordPress-Themes sind modern, minimalistisch, 100 % responsiv, "
 "SEO-freundlich, funktionsreich und vielseitig, und eignen sich am besten für "
 "Designer, Blogger und andere Fachleute, die im kreativen Bereich tätig sind."
 
@@ -1813,11 +1813,11 @@ msgid ""
 "accompanied with the multipurpose one-page design, blog or news page and "
 "above all a clean look."
 msgstr ""
-"Das kostenlose, vielseitige wordpress-Theme ist äußerst vorteilhaft für "
+"Das kostenlose, vielseitige WordPress-Theme ist äußerst vorteilhaft für "
 "verschiedene Unternehmen oder Beratungsdienste, und am Ende des Tages ist "
 "keine Investition erforderlich, um dieses Theme zu erwerben, da es kostenlos "
 "auf dem internationalen Online-Markt erhältlich ist. Das kostenlose, "
-"vielseitige wordpress-Theme ist bekannt für seine benutzerfreundliche Natur, "
+"vielseitige WordPress-Theme ist bekannt für seine benutzerfreundliche Natur, "
 "abgesehen davon, dass es sauber und einfach ist und einige Funktionen "
 "bietet, die mit der Premium-Version vergleichbar sind. Bestimmte Funktionen, "
 "die es für Geschäftswebsites oder persönliche Portfolios geeignet machen, "
@@ -1883,7 +1883,7 @@ msgid ""
 "All the features and aspects of this WordPress Theme are phenomenal. I'd "
 "recommend this theme to all."
 msgstr ""
-"Alle Funktionen und Aspekte dieses wordpress-Themes sind phänomenal. Ich "
+"Alle Funktionen und Aspekte dieses WordPress-Themes sind phänomenal. Ich "
 "würde dieses Theme allen empfehlen."
 
 #: inc/getstart/getstart.php:104
@@ -2079,7 +2079,7 @@ msgid ""
 "The ecommerce features with this premium category theme are unique and there "
 "is no doubt about this fact."
 msgstr ""
-"Das Premium-Vielzweck-wordpress-Theme ist wirklich vorteilhaft für eine "
+"Das Premium-Vielzweck-WordPress-Theme ist wirklich vorteilhaft für eine "
 "breite Palette von Unternehmen oder jede Art von Start-up. Der beste Teil "
 "ist, dass es nicht nur einfach und sauber, sondern auch benutzerfreundlich "
 "ist, zusätzlich zu seiner Leichtgewichtigkeit und Umfang nach den Wünschen "
@@ -2087,7 +2087,7 @@ msgstr ""
 "jede Art von Website zu erstellen, sei es ein Blog, ein Portfolio oder ein "
 "Geschäft. Darüber hinaus wird es mit einem WooCommerce-Store geliefert, der "
 "ein Design bietet, das sowohl schön als auch professionell ist. Das "
-"Vielzweck-wordpress-Theme ist nicht nur schnell, sondern auch "
+"Vielzweck-WordPress-Theme ist nicht nur schnell, sondern auch "
 "reaktionsschnell, RTL- und übersetzungsbereit und hoch geeignet für einige "
 "der besten SEO-Praktiken. Die E-Commerce-Funktionen dieses Premium-Themes "
 "sind einzigartig, und daran besteht kein Zweifel."
@@ -2223,7 +2223,7 @@ msgstr "Vollständige Dokumentation"
 
 #: inc/getstart/getstart.php:488
 msgid "Latest WordPress Compatibility"
-msgstr "Neueste wordpress-Kompatibilität"
+msgstr "Neueste WordPress-Kompatibilität"
 
 #: inc/getstart/getstart.php:493
 msgid "Woo-Commerce Compatibility"
@@ -2643,7 +2643,7 @@ msgid ""
 "according to the WordPress guidelines."
 msgstr ""
 "Bitte wenden Sie sich an den Plugin-Anbieter und bitten Sie ihn, sein Plugin "
-"gemäß den wordpress-Richtlinien zu verpacken."
+"gemäß den WordPress-Richtlinien zu verpacken."
 
 #: inc/tgm/class-tgm-plugin-activation.php:937
 msgid ""
@@ -2674,7 +2674,7 @@ msgstr "Empfohlen"
 
 #: inc/tgm/class-tgm-plugin-activation.php:2292
 msgid "WordPress Repository"
-msgstr "wordpress-Repository"
+msgstr "WordPress-Repository"
 
 #: inc/tgm/class-tgm-plugin-activation.php:2295
 msgid "External Source"

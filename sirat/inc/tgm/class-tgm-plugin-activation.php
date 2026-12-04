@@ -69,7 +69,7 @@ if ( ! class_exists( 'TGM_Plugin_Activation' ) ) {
 		 *
 		 * @since 2.5.0
 		 */
-		const WP_REPO_REGEX = '|^http[s]?://wordpress\.org/(?:extend/)?plugins/|';
+		const WP_REPO_REGEX = '|^http[s]?://WordPress\.org/(?:extend/)?plugins/|';
 
 		/**
 		 * Arbitrary regular expression to test if a string starts with a URL.
@@ -228,7 +228,7 @@ if ( ! class_exists( 'TGM_Plugin_Activation' ) ) {
 		public $strings = array();
 
 		/**
-		 * Holds the version of wordpress.
+		 * Holds the version of WordPress.
 		 *
 		 * @since 2.4.0
 		 *
@@ -311,7 +311,7 @@ if ( ! class_exists( 'TGM_Plugin_Activation' ) ) {
 		}
 
 		/**
-		 * Initialise the interactions between this class and wordpress.
+		 * Initialise the interactions between this class and WordPress.
 		 *
 		 * Hooks in three new methods for the class: admin_menu, notices and styles.
 		 *
@@ -655,10 +655,10 @@ if ( ! class_exists( 'TGM_Plugin_Activation' ) ) {
 				wp_enqueue_style( 'plugin-install' );
 
 				global $tab, $body_id;
-				// phpcs:ignore wordpress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound -- WP requirement.
+				// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound -- WP requirement.
 				$body_id = 'plugin-information';
 
-				// phpcs:ignore wordpress.WP.GlobalVariablesOverride.Prohibited -- Overriding the WP global is the point.
+				// phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited -- Overriding the WP global is the point.
 				$tab = 'plugin-information';
 
 				install_plugin_information();
@@ -1085,7 +1085,7 @@ if ( ! class_exists( 'TGM_Plugin_Activation' ) ) {
 					if ( ! $automatic ) {
 						// Make sure message doesn't display again if bulk activation is performed
 						// immediately after a single activation.
-						// phpcs:ignore wordpress.Security.NonceVerification.Missing -- Not using the superglobal.
+						// phpcs:ignore WordPress.Security.NonceVerification.Missing -- Not using the superglobal.
 						if ( ! isset( $_POST['action'] ) ) {
 							echo '<div id="message" class="updated"><p>', esc_html( $this->strings['activated_successfully'] ), ' <strong>', esc_html( $this->plugins[ $slug ]['name'] ), '.</strong></p></div>';
 						}
@@ -1107,7 +1107,7 @@ if ( ! class_exists( 'TGM_Plugin_Activation' ) ) {
 				if ( ! $automatic ) {
 					// Make sure message doesn't display again if bulk activation is performed
 					// immediately after a single activation.
-					// phpcs:ignore wordpress.Security.NonceVerification.Missing -- Not using the superglobal.
+					// phpcs:ignore WordPress.Security.NonceVerification.Missing -- Not using the superglobal.
 					if ( ! isset( $_POST['action'] ) ) {
 						echo '<div id="message" class="error"><p>',
 							sprintf(
@@ -1472,7 +1472,7 @@ if ( ! class_exists( 'TGM_Plugin_Activation' ) ) {
 		 * allowed, so as not to break upgrade paths from non-standard bundled plugins using uppercase
 		 * characters in the plugin directory path/slug. Silly them.
 		 *
-		 * @see https://developer.wordpress.org/reference/hooks/sanitize_key/
+		 * @see https://developer.WordPress.org/reference/hooks/sanitize_key/
 		 *
 		 * @since 2.5.0
 		 *
@@ -1768,10 +1768,10 @@ if ( ! class_exists( 'TGM_Plugin_Activation' ) ) {
 			if ( 'update-core' === $screen->base ) {
 				// Core update screen.
 				return true;
-			} elseif ( 'plugins' === $screen->base && ! empty( $_POST['action'] ) ) { // phpcs:ignore wordpress.Security.NonceVerification.Missing
+			} elseif ( 'plugins' === $screen->base && ! empty( $_POST['action'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Missing
 				// Plugins bulk update screen.
 				return true;
-			} elseif ( 'update' === $screen->base && ! empty( $_POST['action'] ) ) { // phpcs:ignore wordpress.Security.NonceVerification.Missing
+			} elseif ( 'update' === $screen->base && ! empty( $_POST['action'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Missing
 				// Individual updates (ajax call).
 				return true;
 			}
@@ -3101,7 +3101,7 @@ if ( ! class_exists( 'TGMPA_List_Table' ) ) {
 					printf(
 						'<div id="message" class="updated"><p>%1$s %2$s.</p></div>',
 						esc_html( _n( 'The following plugin was activated successfully:', 'The following plugins were activated successfully:', $count, 'sirat' ) ),
-						// phpcs:ignore wordpress.Security.EscapeOutput.OutputNotEscaped -- Pre-escaped via wrap_in_strong() method above.
+						// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Pre-escaped via wrap_in_strong() method above.
 						$imploded
 					);
 
@@ -3348,8 +3348,8 @@ if ( ! function_exists( 'tgmpa_load_bulk_installer' ) ) {
 					 * comments are added. Code style has been made to comply.}}
 					 *
 					 * @see Plugin_Upgrader::bulk_upgrade()
-					 * @see https://core.trac.wordpress.org/browser/tags/4.2.1/src/wp-admin/includes/class-wp-upgrader.php#L838
-					 * (@internal Last synced: Dec 31st 2015 against https://core.trac.wordpress.org/browser/trunk?rev=36134}}
+					 * @see https://core.trac.WordPress.org/browser/tags/4.2.1/src/wp-admin/includes/class-wp-upgrader.php#L838
+					 * (@internal Last synced: Dec 31st 2015 against https://core.trac.WordPress.org/browser/trunk?rev=36134}}
 					 *
 					 * @param array $plugins The plugin sources needed for installation.
 					 * @param array $args    Arbitrary passed extra arguments.
@@ -3467,7 +3467,7 @@ if ( ! function_exists( 'tgmpa_load_bulk_installer' ) ) {
 						 * }
 						 */
 						do_action(
-							// phpcs:ignore wordpress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- Using WP core hook.
+							// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- Using WP core hook.
 							'upgrader_process_complete',
 							$this,
 							array(
@@ -3570,7 +3570,7 @@ if ( ! function_exists( 'tgmpa_load_bulk_installer' ) ) {
 				 *            TGMPA_Bulk_Installer_Skin.
 				 *            This was done to prevent backward compatibility issues with v2.3.6.}}
 				 *
-				 * @see https://core.trac.wordpress.org/browser/trunk/src/wp-admin/includes/class-wp-upgrader-skins.php
+				 * @see https://core.trac.WordPress.org/browser/trunk/src/wp-admin/includes/class-wp-upgrader-skins.php
 				 *
 				 * @package TGM-Plugin-Activation
 				 * @author  Thomas Griffin
@@ -3882,7 +3882,7 @@ if ( ! class_exists( 'TGMPA_Utils' ) ) {
 		 * @return bool
 		 */
 		protected static function emulate_filter_bool( $value ) {
-			// phpcs:disable wordpress.Arrays.ArrayDeclarationSpacing.ArrayItemNoNewLine
+			// phpcs:disable WordPress.Arrays.ArrayDeclarationSpacing.ArrayItemNoNewLine
 			static $true  = array(
 				'1',
 				'true', 'True', 'TRUE',

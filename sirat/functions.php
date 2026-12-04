@@ -71,7 +71,7 @@ function sirat_setup() {
 	/*
 	 * Enable support for Post Formats.
 	 *
-	 * See: https://codex.wordpress.org/Post_Formats
+	 * See: https://codex.WordPress.org/Post_Formats
 	 */
 	add_theme_support( 'post-formats', array('image','video','gallery','audio',) );
 
@@ -105,7 +105,7 @@ function sirat_activation_notice() {
 				echo '<p class="welcome-text3">'. esc_html__( 'To help you get started quickly, use the options below:', 'sirat' ) .'</p>';
 				echo '<span class="import-btn"><a href="'. esc_url( admin_url( 'admin.php?page=sirat_guide' ) ) .'" class="button button-primary">'. esc_html__( 'IMPORT DEMO', 'sirat' ) .'</a></span>';
 				echo '<span class="demo-btn"><a href="'. esc_url( 'https://preview.vwthemesdemo.com/vw-sirat/' ) .'" class="button button-primary" target=_blank>'. esc_html__( 'VIEW DEMO', 'sirat' ) .'</a></span>';
-				echo '<span class="upgrade-btn"><a href="'. esc_url( 'https://www.vwthemes.com/products/multipurpose-wordpress-theme' ) .'" class="button button-primary" target=_blank>'. esc_html__( 'UPGRADE TO PRO', 'sirat' ) .'</a></span>';
+				echo '<span class="upgrade-btn"><a href="'. esc_url( 'https://www.vwthemes.com/products/multipurpose-WordPress-theme' ) .'" class="button button-primary" target=_blank>'. esc_html__( 'UPGRADE TO PRO', 'sirat' ) .'</a></span>';
 				echo '<span class="bundle-btn"><a href="'. esc_url( 'https://www.vwthemes.com/products/wp-theme-bundle' ) .'" class="button button-primary" target=_blank>'. esc_html__( 'BUNDLE OF 500+ THEMES', 'sirat' ) .'</a></span>';
 			echo '</div>';
 			echo '<div class="notice-img1">';
@@ -689,18 +689,18 @@ require get_template_directory() . '/inc/custom-header.php';
 
 function sirat_init_setup() {
 	define('SIRAT_FREE_THEME_DOC',__('https://preview.vwthemesdemo.com/docs/free-sirat/','sirat'));
-	define('SIRAT_SUPPORT',__('https://wordpress.org/support/theme/sirat/','sirat'));
-	define('SIRAT_REVIEW',__('https://wordpress.org/support/theme/sirat/reviews','sirat'));
-	define('SIRAT_BUY_NOW',__('https://www.vwthemes.com/products/multipurpose-wordpress-theme','sirat'));
+	define('SIRAT_SUPPORT',__('https://WordPress.org/support/theme/sirat/','sirat'));
+	define('SIRAT_REVIEW',__('https://WordPress.org/support/theme/sirat/reviews','sirat'));
+	define('SIRAT_BUY_NOW',__('https://www.vwthemes.com/products/multipurpose-WordPress-theme','sirat'));
 	define('SIRAT_LIVE_DEMO',__('https://preview.vwthemesdemo.com/vw-sirat/','sirat'));
 	define('SIRAT_PRO_DOC',__('https://preview.vwthemesdemo.com/docs/vw-sirat-pro/','sirat'));
 	define('SIRAT_FAQ',__('https://www.vwthemes.com/faqs/','sirat'));
 	define('SIRAT_CONTACT',__('https://www.vwthemes.com/contact/','sirat'));
-	define('SIRAT_CHILD_THEME',__('https://developer.wordpress.org/themes/advanced-topics/child-themes/','sirat'));
+	define('SIRAT_CHILD_THEME',__('https://developer.WordPress.org/themes/advanced-topics/child-themes/','sirat'));
 	define('SIRAT_THEME_BUNDLE_BUY_NOW',__('https://www.vwthemes.com/products/wp-theme-bundle','sirat'));
 	define('SIRAT_THEME_BUNDLE_DOC',__('https://preview.vwthemesdemo.com/docs/theme-bundle/','sirat'));
 
-	define('SIRAT_CREDIT',__('https://www.vwthemes.com/products/free-multipurpose-wordpress-theme','sirat'));
+	define('SIRAT_CREDIT',__('https://www.vwthemes.com/products/free-multipurpose-WordPress-theme','sirat'));
 	if ( ! function_exists( 'sirat_credit' ) ) {
 		function sirat_credit(){
 			echo "<a href=".esc_url(SIRAT_CREDIT)." target='_blank'>".esc_html__('Sirat WordPress Theme','sirat')."</a>";

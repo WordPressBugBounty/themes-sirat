@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Sirat 1.6.8\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/sirat\n"
+"Report-Msgid-Bugs-To: https://WordPress.org/support/theme/sirat\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -28,7 +28,7 @@ msgstr ""
 #. Theme URI of the theme
 #: style.css
 #: functions.php:670
-msgid "https://www.vwthemes.com/products/free-multipurpose-wordpress-theme"
+msgid "https://www.vwthemes.com/products/free-multipurpose-WordPress-theme"
 msgstr ""
 
 #. Description of the theme
@@ -250,15 +250,15 @@ msgid "https://preview.vwthemesdemo.com/docs/free-sirat/"
 msgstr ""
 
 #: functions.php:659
-msgid "https://wordpress.org/support/theme/sirat/"
+msgid "https://WordPress.org/support/theme/sirat/"
 msgstr ""
 
 #: functions.php:660
-msgid "https://wordpress.org/support/theme/sirat/reviews"
+msgid "https://WordPress.org/support/theme/sirat/reviews"
 msgstr ""
 
 #: functions.php:661
-msgid "https://www.vwthemes.com/products/multipurpose-wordpress-theme"
+msgid "https://www.vwthemes.com/products/multipurpose-WordPress-theme"
 msgstr ""
 
 #: functions.php:662
@@ -278,7 +278,7 @@ msgid "https://www.vwthemes.com/contact/"
 msgstr ""
 
 #: functions.php:666
-msgid "https://developer.wordpress.org/themes/advanced-topics/child-themes/"
+msgid "https://developer.WordPress.org/themes/advanced-topics/child-themes/"
 msgstr ""
 
 #: functions.php:667
@@ -759,7 +759,7 @@ msgid "Slider Settings"
 msgstr ""
 
 #: inc/customizer.php:475
-msgid "Free theme has 3 slides options, For unlimited slides and more options <a class=\"go-pro-btn\" target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-wordpress-theme\">GET PRO</a>"
+msgid "Free theme has 3 slides options, For unlimited slides and more options <a class=\"go-pro-btn\" target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-WordPress-theme\">GET PRO</a>"
 msgstr ""
 
 #: inc/customizer.php:485
@@ -972,7 +972,7 @@ msgid "Our Services Settings"
 msgstr ""
 
 #: inc/customizer.php:885
-msgid "For more options of services section <a class=\"go-pro-btn\" target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-wordpress-theme\">GET PRO</a>"
+msgid "For more options of services section <a class=\"go-pro-btn\" target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-WordPress-theme\">GET PRO</a>"
 msgstr ""
 
 #: inc/customizer.php:900
@@ -1112,7 +1112,7 @@ msgid "Footer Settings"
 msgstr ""
 
 #: inc/customizer.php:1242
-msgid "For more options of footer section <a class=\"go-pro-btn\" target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-wordpress-theme\">GET PRO</a>"
+msgid "For more options of footer section <a class=\"go-pro-btn\" target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-WordPress-theme\">GET PRO</a>"
 msgstr ""
 
 #: inc/customizer.php:1252

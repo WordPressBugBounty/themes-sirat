@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 define( 'SIRAT_POPUP_META_KEY', 'sirat_popup_dismissed' );
 define( 'SIRAT_POPUP_NONCE', 'sirat_popup_dismiss' );
 define( 'SIRAT_POPUP_SNOOZE', 2 * DAY_IN_SECONDS );
-define( 'SIRAT_PRO_SLUG', 'multipurpose-wordpress-theme' );
+define( 'SIRAT_PRO_SLUG', 'multipurpose-WordPress-theme' );
 define( 'SIRAT_PRO_PRICE_URL', 'https://www.vwthemes.com/products/' . SIRAT_PRO_SLUG . '.js' );
 define( 'SIRAT_PRO_PRICE_TRANSIENT', 'sirat_pro_price' );
 
@@ -79,7 +79,7 @@ function sirat_frontend_promo_popup() {
 	}
 
 	$sirat_logo_url = get_template_directory_uri() . '/assets/images/final-logo.png';
-	$sirat_buy_url  = defined( 'SIRAT_BUY_NOW' ) ? SIRAT_BUY_NOW : 'https://www.vwthemes.com/products/multipurpose-wordpress-theme';
+	$sirat_buy_url  = defined( 'SIRAT_BUY_NOW' ) ? SIRAT_BUY_NOW : 'https://www.vwthemes.com/products/multipurpose-WordPress-theme';
 	$sirat_demo_url = defined( 'SIRAT_LIVE_DEMO' ) ? SIRAT_LIVE_DEMO : 'https://preview.vwthemesdemo.com/vw-sirat/';
 	$sirat_nonce    = wp_create_nonce( SIRAT_POPUP_NONCE );
 	$sirat_price    = sirat_get_pro_price();

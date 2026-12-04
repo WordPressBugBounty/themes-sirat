@@ -472,7 +472,7 @@ function sirat_customize_register( $wp_customize ) {
 	//Slider 
 	$wp_customize->add_section( 'sirat_slidersettings' , array(
     	'title'      => __( 'Slider Settings', 'sirat' ),
-    	'description' => __('Free theme has 3 slides options, For unlimited slides and more options <a class="go-pro-btn" target="blank" href="https://www.vwthemes.com/products/multipurpose-wordpress-theme">GET PRO</a>','sirat'),
+    	'description' => __('Free theme has 3 slides options, For unlimited slides and more options <a class="go-pro-btn" target="blank" href="https://www.vwthemes.com/products/multipurpose-WordPress-theme">GET PRO</a>','sirat'),
 		'panel' => 'sirat_homepage_panel'
 	) );
 
@@ -882,7 +882,7 @@ function sirat_customize_register( $wp_customize ) {
 	//Our Services section
 	$wp_customize->add_section( 'sirat_services_section' , array(
     	'title'      => __( 'Our Services Settings', 'sirat' ),
-    	'description' => __('For more options of services section <a class="go-pro-btn" target="blank" href="https://www.vwthemes.com/products/multipurpose-wordpress-theme">GET PRO</a>','sirat'),
+    	'description' => __('For more options of services section <a class="go-pro-btn" target="blank" href="https://www.vwthemes.com/products/multipurpose-WordPress-theme">GET PRO</a>','sirat'),
 		'priority'   => null,
 		'panel' => 'sirat_homepage_panel'
 	) );
@@ -1239,7 +1239,7 @@ function sirat_customize_register( $wp_customize ) {
 	//Footer Text
 	$wp_customize->add_section('sirat_footer',array(
 		'title'	=> __('Footer Settings','sirat'),
-		'description' => __('For more options of footer section <a class="go-pro-btn" target="blank" href="https://www.vwthemes.com/products/multipurpose-wordpress-theme">GET PRO</a>','sirat'),
+		'description' => __('For more options of footer section <a class="go-pro-btn" target="blank" href="https://www.vwthemes.com/products/multipurpose-WordPress-theme">GET PRO</a>','sirat'),
 		'panel' => 'sirat_homepage_panel',
 	));
 
@@ -3824,7 +3824,7 @@ final class Sirat_Customize {
 			'priority'   => 1,
 			'title'    => esc_html__( 'SIRAT PRO', 'sirat' ),
 			'pro_text' => esc_html__( 'UPGRADE PRO', 'sirat' ),
-			'pro_url'  => esc_url('https://www.vwthemes.com/products/multipurpose-wordpress-theme'),
+			'pro_url'  => esc_url('https://www.vwthemes.com/products/multipurpose-WordPress-theme'),
 		) )	);
 
 		// Register sections.

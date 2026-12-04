@@ -2,7 +2,7 @@
 /**
  * The template for displaying Archive pages.
  *
- * Learn more: http://codex.wordpress.org/Template_Hierarchy
+ * Learn more: http://codex.WordPress.org/Template_Hierarchy
  *
  * @package Sirat
  */

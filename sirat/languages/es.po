@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Sirat 1.3.9\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/sirat\n"
+"Report-Msgid-Bugs-To: https://WordPress.org/support/theme/sirat\n"
 "POT-Creation-Date: 2024-07-29T10:01:35+05:30\n"
 "PO-Revision-Date: 2024-08-24 13:06+0530\n"
 "Last-Translator: \n"
@@ -23,8 +23,8 @@ msgstr "Sirat"
 
 #. Theme URI of the theme
 #: style.css functions.php:455
-msgid "https://www.vwthemes.com/products/free-multipurpose-wordpress-theme"
-msgstr "https://www.vwthemes.com/products/free-multipurpose-wordpress-theme"
+msgid "https://www.vwthemes.com/products/free-multipurpose-WordPress-theme"
+msgstr "https://www.vwthemes.com/products/free-multipurpose-WordPress-theme"
 
 #. Description of the theme
 #: style.css
@@ -283,16 +283,16 @@ msgid "https://preview.vwthemesdemo.com/docs/free-sirat/"
 msgstr "https://preview.vwthemesdemo.com/docs/free-sirat/"
 
 #: functions.php:446
-msgid "https://wordpress.org/support/theme/sirat/"
-msgstr "https://wordpress.org/support/theme/sirat/"
+msgid "https://WordPress.org/support/theme/sirat/"
+msgstr "https://WordPress.org/support/theme/sirat/"
 
 #: functions.php:447
-msgid "https://wordpress.org/support/theme/sirat/reviews"
-msgstr "https://wordpress.org/support/theme/sirat/reviews"
+msgid "https://WordPress.org/support/theme/sirat/reviews"
+msgstr "https://WordPress.org/support/theme/sirat/reviews"
 
 #: functions.php:448
-msgid "https://www.vwthemes.com/products/multipurpose-wordpress-theme"
-msgstr "https://www.vwthemes.com/products/multipurpose-wordpress-theme"
+msgid "https://www.vwthemes.com/products/multipurpose-WordPress-theme"
+msgstr "https://www.vwthemes.com/products/multipurpose-WordPress-theme"
 
 #: functions.php:449
 msgid "https://preview.vwthemesdemo.com/vw-sirat/"
@@ -311,8 +311,8 @@ msgid "https://www.vwthemes.com/contact/"
 msgstr "https://www.vwthemes.com/contact/"
 
 #: functions.php:453
-msgid "https://developer.wordpress.org/themes/advanced-topics/child-themes/"
-msgstr "https://developer.wordpress.org/themes/advanced-topics/child-themes/"
+msgid "https://developer.WordPress.org/themes/advanced-topics/child-themes/"
+msgstr "https://developer.WordPress.org/themes/advanced-topics/child-themes/"
 
 #: functions.php:458
 msgid "Sirat WordPress Theme"
@@ -684,11 +684,11 @@ msgstr "Configuración del Deslizador"
 msgid ""
 "Free theme has 3 slides options, For unlimited slides and more options <a "
 "class=\"go-pro-btn\" target=\"blank\" href=\"https://www.vwthemes.com/"
-"products/multipurpose-wordpress-theme/\">GET PRO</a>"
+"products/multipurpose-WordPress-theme/\">GET PRO</a>"
 msgstr ""
 "El tema gratuito tiene 3 opciones de diapositivas. Para diapositivas "
 "ilimitadas y más opciones <a class=\"go-pro-btn\" target=\"blank\" "
-"href=\"https://www.vwthemes.com/products/multipurpose-wordpress-theme"
+"href=\"https://www.vwthemes.com/products/multipurpose-WordPress-theme"
 "\">OBTENER PRO</a>"
 
 #: inc/customizer.php:485 inc/customizer.php:2927
@@ -887,11 +887,11 @@ msgstr "Configuración de Nuestros Servicios"
 msgid ""
 "For more options of services section <a class=\"go-pro-btn\" "
 "target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-"
-"wordpress-theme/\">GET PRO</a>"
+"WordPress-theme/\">GET PRO</a>"
 msgstr ""
 "Para más opciones de la sección de servicios <a class=\"go-pro-btn\" "
 "target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-"
-"wordpress-theme/\">OBTENER PRO</a>"
+"WordPress-theme/\">OBTENER PRO</a>"
 
 #: inc/customizer.php:900
 msgid "Add Section Title"
@@ -1056,12 +1056,12 @@ msgstr "Configuración del Pie de Página"
 #: inc/customizer.php:1242
 msgid ""
 "For more options of footer section <a class=\"go-pro-btn\" target=\"blank\" "
-"href=\"https://www.vwthemes.com/products/multipurpose-wordpress-theme\">GET "
+"href=\"https://www.vwthemes.com/products/multipurpose-WordPress-theme\">GET "
 "PRO</a>"
 msgstr ""
 "Para más opciones de la sección de pie de página <a class=\"go-pro-btn\" "
 "target=\"blank\" href=\"https://www.vwthemes.com/products/multipurpose-"
-"wordpress-theme/\">OBTENER PRO</a>"
+"WordPress-theme/\">OBTENER PRO</a>"
 
 #: inc/customizer.php:1252
 msgid "Show / Hide Footer"
@@ -2688,7 +2688,7 @@ msgid ""
 "according to the WordPress guidelines."
 msgstr ""
 "Por favor, contacta al proveedor del plugin y pídeles que empaqueten su "
-"plugin de acuerdo con las directrices de wordpress."
+"plugin de acuerdo con las directrices de WordPress."
 
 #: inc/tgm/class-tgm-plugin-activation.php:937
 msgid ""

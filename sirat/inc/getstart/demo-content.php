@@ -28,7 +28,7 @@
 
                   // Install the plugin
                   $sirat_crawl_hunt_upgrader = new Plugin_Upgrader(new Automatic_Upgrader_Skin());
-                  $sirat_crawl_hunt_upgrader->install('https://downloads.wordpress.org/plugin/crawl-hunt-seo-audit-tool.latest-stable.zip');
+                  $sirat_crawl_hunt_upgrader->install('https://downloads.WordPress.org/plugin/crawl-hunt-seo-audit-tool.latest-stable.zip');
                   wp_clean_plugins_cache();
               }
               // Activate the plugin
@@ -55,7 +55,7 @@
 
                   // Install the plugin
                   $sirat_upgrader = new Plugin_Upgrader();
-                  $sirat_upgrader->install('https://downloads.wordpress.org/plugin/ibtana-visual-editor.latest-stable.zip');
+                  $sirat_upgrader->install('https://downloads.WordPress.org/plugin/ibtana-visual-editor.latest-stable.zip');
               }
               // Activate the plugin
               activate_plugin($sirat_plugin_file);
